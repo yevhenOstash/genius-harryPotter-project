@@ -1,0 +1,21 @@
+.secondary-title {
+  margin-bottom: 32px;
+  font-family: 'BluuNextCyrillic', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--color-main-text);
+
+  @media screen and (min-width: $bp-tablet) {
+    margin-bottom: 50px;
+    font-size: 52px;
+    line-height: 1.25;
+  }
+
+  @media screen and (min-width: $bp-dekstop) {
+    margin-bottom: 70px;
+    font-size: 80px;
+  }
+}

@@ -1,0 +1,81 @@
+.hero-section {
+  width: 100%;
+  padding: 64px 0px 110px 0px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(29, 29, 29, 1) 0%,
+      rgba(29, 29, 29, 0.92) 22%,
+      rgba(29, 29, 29, 0.52) 48%,
+      rgba(29, 29, 29, 0) 72%
+    ),
+    linear-gradient(to top, rgba(29, 29, 29, 1) 0%, rgba(29, 29, 29, 0) 309px),
+    url('../../images/hogwars-back.webp');
+
+  @media screen and (min-width: $bp-tablet) {
+    padding: 76px 0px 160px 0px;
+    background-position: top;
+  }
+
+  @media screen and (min-width: $bp-dekstop) {
+    padding: 100px 0px 253px 0px;
+  }
+
+  &__title {
+    text-align: center;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 36px;
+    color: var(--color-main-text);
+    font-family: 'BluuNextCyrillic', sans-serif;
+
+    @media screen and (min-width: $bp-tablet) {
+      font-size: 52px;
+      line-height: 1.25;
+      margin-bottom: 52px;
+    }
+
+    @media screen and (min-width: $bp-dekstop) {
+      font-size: 80px;
+      margin-bottom: 80px;
+    }
+  }
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 280px;
+    height: 52px;
+    border-radius: 100px;
+    font-size: 16px;
+    line-height: 1.3;
+    font-weight: 700;
+    background-color: var(--color-button);
+    font-family: 'BluuNextCyrillic', sans-serif;
+    border: 1px solid var(--color-button);
+
+    @media screen and (min-width: $bp-tablet) {
+      width: 300px;
+      max-width: none;
+      height: 60px;
+      font-size: 18px;
+    }
+
+    &:hover {
+      background-color: var(--color-main-back);
+      color: var(--color-button);
+    }
+  }
+}

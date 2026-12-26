@@ -1,0 +1,15 @@
+@import './utils/fonts';
+@import './utils/utils';
+@import './utils/variables';
+
+@import './base';
+
+@import './layouts/hero-section';
+@import './layouts/info-section';
+@import './layouts/students-section';
+@import './layouts/staff-section';
+@import './layouts/place-section';
+
+@import './components/title';
+@import './components/card';
+@import './components/active';
